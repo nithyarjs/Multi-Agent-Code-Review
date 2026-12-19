@@ -1,0 +1,7 @@
+streamlit
+crewai
+pylint
+flake8
+bandit
+pytest
+python-dotenv
